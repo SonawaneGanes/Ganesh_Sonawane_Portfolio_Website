@@ -162,6 +162,7 @@ export const portfolioData = {
     "Tata Data Visualization",
   ],
   achievements: [
+    "National Finalist – CodersInPune Hackathon 2026 | Top 17 out of 1,052+ Teams",
     "Completed Google GenAI Exchange Program (2025) — Vertex AI, Gemini, Imagen",
     "Delivered 4 end-to-end software projects including enterprise backend, chatbot, CV system, and automation tool",
     "Strong SDLC foundation with Git, Docker, CI/CD, Linux, and Agile practices aligned with IBM DevOps methodology",
